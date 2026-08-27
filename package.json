@@ -1,0 +1,26 @@
+{
+  "name": "modules-practise",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/msx993/modules-practise#readme",
+  "bugs": {
+    "url": "https://github.com/msx993/modules-practise/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/msx993/modules-practise.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}
